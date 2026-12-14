@@ -20,6 +20,13 @@ h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(38px,9vw,58px);line
 .frame{width:100%;height:1180px;border:1px solid var(--line);border-radius:14px;background:#fff}
 .btn{display:block;text-align:center;background:var(--green);color:#fff;text-decoration:none;font-weight:650;font-size:18px;padding:17px 20px;border-radius:12px;margin:22px 0 10px}
 .note{font-size:14px;color:var(--muted);line-height:1.55;text-align:center}
+.wall{margin:0 0 34px}.wall h2{font-family:Georgia,serif;font-weight:500;font-size:32px;margin:0 0 8px}.wall>p{color:var(--muted);line-height:1.55;margin:0 0 18px}
+.idea{border:1px solid var(--line);border-radius:16px;background:#fff;padding:22px;margin:0 0 14px}
+.idea .num{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.idea h3{font-size:26px;line-height:1.25;margin:8px 0 14px}
+.gauge{height:12px;background:#e7ebe8;border-radius:99px;overflow:hidden;margin:0 0 10px}.gauge i{display:block;height:100%;background:var(--green);border-radius:99px}
+.count{font-weight:700;color:var(--green);margin:0 0 16px}
+.support{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:650;padding:13px 18px;border-radius:11px}
 @media(max-width:560px){.steps{grid-template-columns:1fr}.frame{height:1280px}}
 </style>
 </head>
@@ -30,12 +37,23 @@ h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(38px,9vw,58px);line
 <h1>6 voix et on y va !</h1>
 <p class="lead">Propose une sortie, ou soutiens une envie déjà affichée.</p>
 <p class="sub">Dès que 6 jeunes sont intéressés par la même envie, on se retrouve à la MJC pour l'organiser ensemble. Pas besoin de connaître la MJC. Pas d'inscription. Ça prend moins d'une minute.</p>
+<section class="wall" aria-label="Le mur des envies">
+<h2>Le mur des envies</h2>
+<p>Voici les idées déjà proposées. Si l’une te plaît, soutiens-la : à 6 voix, on se retrouve à la MJC pour l’organiser ensemble.</p>
+<article class="idea">
+<div class="num">Envie n°1 · Nature / plein air</div>
+<h3>Partir en vacances à la neige</h3>
+<div class="gauge"><i style="width:17%"></i></div>
+<p class="count">1 voix sur 6</p>
+<a class="support" href="#formulaire">Je soutiens cette envie</a>
+</article>
+</section>
 <div class="steps">
 <div class="step"><b>1. Je propose</b>Une envie de sortie, simplement.</div>
 <div class="step"><b>2. Je soutiens</b>Une idée déjà affichée sur le mur.</div>
 <div class="step"><b>3. On se retrouve</b>À 6 voix, rendez-vous à la MJC.</div>
 </div>
-<iframe class="frame" title="Formulaire 6 voix et on y va" src="https://docs.google.com/forms/d/e/1FAIpQLSeC4C7jr1MDJqZD6x3INCqlQ4mfGsq5sgaGPsyNX_M0HB1Zsw/viewform?embedded=true">Chargement…</iframe>
+<iframe id="formulaire" class="frame" title="Formulaire 6 voix et on y va" src="https://docs.google.com/forms/d/e/1FAIpQLSeC4C7jr1MDJqZD6x3INCqlQ4mfGsq5sgaGPsyNX_M0HB1Zsw/viewform?embedded=true">Chargement…</iframe>
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeC4C7jr1MDJqZD6x3INCqlQ4mfGsq5sgaGPsyNX_M0HB1Zsw/viewform">Ouvrir le formulaire en plein écran</a>
 <p class="note">Tes réponses servent uniquement à organiser les sorties Cité'Jeune. Le contact est facultatif.</p>
 </main>
